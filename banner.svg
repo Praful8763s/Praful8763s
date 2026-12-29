@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-label="Praful Sonwane, full-stack developer. React and Django.">
+  <style>
+    text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#f8fafc}
+    .m{fill:#94a3b8;font-size:20px}
+    .n{font-size:18px;font-weight:600}
+  </style>
+  <rect width="900" height="320" rx="20" fill="#0f172a"/>
+  <text x="450" y="90" text-anchor="middle" font-size="54" font-weight="800">Praful Sonwane</text>
+  <text x="450" y="128" text-anchor="middle" class="m">Full-stack developer, tech creator and co-founder of Zsyio Technology</text>
+
+  <path id="req" d="M250 215 C370 175 530 175 650 215" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="6 8">
+    <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+  <path id="res" d="M650 245 C530 285 370 285 250 245" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="6 8">
+    <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+
+  <rect x="90" y="200" width="160" height="60" rx="12" fill="#1e293b" stroke="#22d3ee" stroke-width="2"/>
+  <text x="170" y="237" text-anchor="middle" class="n">React</text>
+  <rect x="650" y="200" width="160" height="60" rx="12" fill="#1e293b" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="730" y="237" text-anchor="middle" class="n">Django</text>
+
+  <circle r="7" fill="#22d3ee"><animateMotion dur="3s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#req"/></animateMotion><animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></circle>
+  <circle r="7" fill="#8b5cf6"><animateMotion dur="3s" repeatCount="indefinite" keyPoints="0;0;1" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#res"/></animateMotion><animate attributeName="opacity" values="0;1" keyTimes="0;0.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></circle>
+  <text x="450" y="176" text-anchor="middle" class="m" font-size="15">GET /api/ideas</text>
+  <text x="450" y="304" text-anchor="middle" class="m" font-size="15">200 OK</text>
+</svg>
